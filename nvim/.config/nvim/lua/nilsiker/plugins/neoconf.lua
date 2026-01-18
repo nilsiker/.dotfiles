@@ -1,5 +1,8 @@
 return {
     "folke/neoconf.nvim",
+    dependencies = {
+        "neovim/nvim-lspconfig"
+    },
     priority = 1001,
     config = function()
         require('neoconf').setup({

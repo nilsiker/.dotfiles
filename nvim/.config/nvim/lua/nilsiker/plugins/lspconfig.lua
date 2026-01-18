@@ -7,15 +7,16 @@ return {
         "williamboman/mason-lspconfig.nvim",
         "L3MON4D3/LuaSnip",
         "folke/neoconf.nvim",
-        "hrsh7th/cmp-nvim-lsp",
     },
     config = function()
-        local cmp_lsp = require("cmp_nvim_lsp")
+        local blink_capabilities = require("blink.cmp").get_lsp_capabilities()
+
+
         local capabilities = vim.tbl_deep_extend(
             "force",
             {},
             vim.lsp.protocol.make_client_capabilities(),
-            cmp_lsp.default_capabilities()
+            blink_capabilities
         )
 
         require('lazydev').setup() -- setup some niceties for lua lsp (like vim globals)
