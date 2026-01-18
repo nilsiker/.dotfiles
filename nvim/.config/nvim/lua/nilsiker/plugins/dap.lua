@@ -15,9 +15,11 @@ return {
                 type = "godot",
                 request = "launch",
                 name = "Launch scene",
-                project = "${workspaceFolder}"
+                project = "${workspaceFolder}",
+                launch_scene = true
             }
         }
+
         vim.keymap.set("n", "db", dap.toggle_breakpoint)
         vim.keymap.set("n", "<F5>", dap.continue)
         vim.keymap.set("n", "<F8>", dap.close)

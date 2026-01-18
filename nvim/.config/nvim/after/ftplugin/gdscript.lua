@@ -15,6 +15,7 @@ if not vim.lsp.get_clients({ bufnr = 0 })[1] then
         end
     })
 
+
     -- DAP configuration for Godot
     local dap = require('dap')
 
